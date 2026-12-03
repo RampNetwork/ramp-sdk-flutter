@@ -21,7 +21,7 @@ Upgrading from 4.x? See [MIGRATION.md](MIGRATION.md).
   identity verification camera capture.
 - **iOS:** deployment target 13+. Add `NSCameraUsageDescription` and photo
   library usage descriptions for identity verification and document upload.
-- Requires Flutter 3.44+ / Dart 3.12+.
+- Requires Flutter 3.47+ / Dart 3.13+.
 
 ### Usage
 
@@ -99,7 +99,7 @@ For more configuration parameters see
   `target=_blank` / `window.open` open in the system browser via
   `NavigationDelegate` and a forked `webview_flutter`
   ([mateusz-ramp/flutter_packages](https://github.com/mateusz-ramp/flutter_packages/tree/webview-target-blank)
-  / commit `a37d157`), declared as a direct dependency of this package so hosts
+  / commit `2a8d31e`), declared as a direct dependency of this package so hosts
   pick it up transitively (no host `dependency_overrides` required unless
   another package pins pub.dev `webview_flutter`).
 - Android WebView `<input type="file">` uses `file_picker` (and the camera via

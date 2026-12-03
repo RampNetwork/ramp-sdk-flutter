@@ -8,7 +8,7 @@ or iOS plugin shells).
 
 | | 4.x | 5.x |
 | --- | --- | --- |
-| Flutter / Dart | Flutter `>=3.3.0` / Dart `>=3.2.3 <4.0.0` | Flutter 3.44+ / Dart 3.12+ |
+| Flutter / Dart | Flutter `>=3.3.0` / Dart `>=3.2.3 <4.0.0` | Flutter 3.47+ / Dart 3.13+ |
 | Android | `minSdkVersion` 21 | `minSdkVersion` 24+ |
 | iOS | deployment target 11.0 | deployment target 13+ |
 

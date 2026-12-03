@@ -2,10 +2,12 @@ name: ramp_flutter
 description: "Ramp Network for Flutter loads the Ramp widget in a Flutter WebView with a unified Dart API for iOS and Android."
 version: 5.0.0
 homepage: https://ramp.network/
+# Not publishable while webview_flutter comes from the git fork (see docs/oncreatewindow.md).
+publish_to: none
 
 environment:
-  sdk: ^3.12.2
-  flutter: ">=3.44.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
@@ -19,17 +21,17 @@ dependencies:
   webview_flutter:
     git:
       url: https://github.com/mateusz-ramp/flutter_packages.git
-      ref: a37d157a9160fbd509484e9bb176be038c4d153c
+      ref: 2a8d31e91c6753deea2b0ea9c5b0a754079e13ae
       path: packages/webview_flutter/webview_flutter
   webview_flutter_android:
     git:
       url: https://github.com/mateusz-ramp/flutter_packages.git
-      ref: a37d157a9160fbd509484e9bb176be038c4d153c
+      ref: 2a8d31e91c6753deea2b0ea9c5b0a754079e13ae
       path: packages/webview_flutter/webview_flutter_android
   webview_flutter_wkwebview:
     git:
       url: https://github.com/mateusz-ramp/flutter_packages.git
-      ref: a37d157a9160fbd509484e9bb176be038c4d153c
+      ref: 2a8d31e91c6753deea2b0ea9c5b0a754079e13ae
       path: packages/webview_flutter/webview_flutter_wkwebview
 
 dev_dependencies:
